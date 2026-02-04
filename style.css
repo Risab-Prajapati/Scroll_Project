@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    background-image: url("nature.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 585px;
+    width: 100%;
+}
+
+nav {
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 20px;
+}
+
+.logo img {
+    height: 70px;
+    width: 70px;
+}
+
+ul {
+    display: flex;
+    gap: 60px;
+}
+
+li {
+    list-style-type: none;
+    font-size: 1.3rem;
+    align-items: baseline;
+}
+
+a:hover {
+    color: white;
+}
+
+.links button {
+    background-color: transparent;
+    border: none;
+    font-size: 1.3rem;
+}
+
+li a {
+    text-decoration: none;
+    color: black;
+}
+
+.hero-sec {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 60vh;
+}
+
+p {
+    width: 50%;
+}
+
+.hero-sec h1 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+button {
+    width: 100px;
+    padding: 10px 5px;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.section {
+    text-align: center;
+    margin-top: 10px;
+    background-color: hsl(180, 4%, 98%);
+}
+
+.title {
+    height: 400px;
+    font-size: 1.4rem;
+}
+
+.section span {
+    color: rgb(0, 255, 170);
+}
+
+footer {
+    height: 70px;
+    background-color: hsl(0, 0%, 15%);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 0;
+}
+
+.sidebar {
+    display: none;
+}
+
+@media screen and (max-width: 670px) {
+    .sidebar {
+        display: flex;
+    }
+
+    .show ul{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        position: absolute;
+        top: 0;
+        /* background-color: rgb(203, 203, 200); */
+        height: 100%;
+        width: 100%;
+        backdrop-filter: blur(10px);
+        transition: all 0.5s ease-in;
+    }
+
+    .sidebar ul li {
+        font-size: 1.7rem;
+        font-weight: 600;
+    }
+
+    .sidebar button {
+        position: absolute;
+        text-align: center;
+        background-color: transparent;
+        border: none;
+        font-size: 1.4rem;
+        top: 0;
+        right: 0;
+    }
+
+    #x-mark{
+        display: none;
+    }
+
+    .show #x-mark{
+        display: flex;
+        position: absolute;
+        right: 30px;
+    }
+
+    .show #bars{
+        display: none;
+    }
+
+    nav .links {
+        display: none;
+    }
+}
